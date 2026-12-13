@@ -4,7 +4,7 @@ Human-written record of notable changes — the *why* and the *shape*, not every
 
 ## 2026-12-13
 
-- **The browser script tool leaves the ask tier.** The `ask` tier lost one member. The browser script tool (`javascript_tool`) joined it on 2026-09-24 and left on 2026-12-11 by the user's ruling. An `ask` rule prompts on every call in every permission mode and outranks any allow, so approving a browser task once could never cover the script calls inside it. The session classifier still screens those calls. `META_ARCHITECTURE.md` (the Sentinel row) now says so.
+- **The browser script tool leaves the ask tier.** The `ask` tier lost one member. The browser script tool (`javascript_tool`) joined it on 2026-09-24 and left on 2026-12-11 by the user's ruling. An `ask` rule prompts on every call in every permission mode and outranks any allow, so approving a browser task once could never cover the script calls inside it. `META_ARCHITECTURE.md` (the Sentinel row) now says so.
 
 ## 2026-11-01
 
