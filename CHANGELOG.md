@@ -2,6 +2,10 @@
 
 Human-written record of notable changes — the *why* and the *shape*, not every merged PR. Milestone batches get a tagged release with short notes (from `v1.0.0`, 2026-06-11); entries are grouped by date, newest first. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), adapted to a dated scheme. A date that carries a tagged release names the version in its heading, and that version links to the diff against the release before it, so anyone arriving from a release page can find the matching section. Dates without a version were merged between releases.
 
+## 2026-12-13
+
+- **The browser script tool leaves the ask tier.** The `ask` tier lost one member. The browser script tool (`javascript_tool`) joined it on 2026-09-24 and left on 2026-12-11 by the user's ruling. An `ask` rule prompts on every call in every permission mode and outranks any allow, so approving a browser task once could never cover the script calls inside it. The session classifier still screens those calls. `META_ARCHITECTURE.md` (the Sentinel row) now says so.
+
 ## 2026-11-01
 
 - **The hardening list drops a stale claim.** The README's hardening line and the tour's security card listed container sandboxing for web-facing agents. That stopped being true when the heartbeat agent retired on 2026-08-07, since its container was the only sandboxed path, and no session in the source workspace runs sandboxed today. The adoption guide's suggestion to sandbox agents that touch the open web stays, because it's advice to adopters.
